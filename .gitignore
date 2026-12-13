@@ -1,5 +1,7 @@
 src/main/resources/**/*.in
 src/main/resources/**/*.out
+src/test/resources/**/*.in
+src/test/resources/**/*.out
 
 *.semanticdb
 
