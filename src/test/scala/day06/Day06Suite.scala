@@ -14,6 +14,6 @@ class Day06Suite extends munit.FunSuite:
 
   test("Part 2"):
     val connections = parse(read("example.in"))
-    val (positions, target) = parsePart2(read("example.part2.in"))
-    val (x, y) = part2(connections, positions, target)
+    val (coordinates, target) = parsePart2(read("example.part2.in"))
+    val (x, y) = part2(connections, coordinates, target)
     assertEquals(s"$x,$y", read("example.part2.out").stripTrailing)
