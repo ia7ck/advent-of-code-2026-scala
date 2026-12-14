@@ -53,7 +53,6 @@ def part1(connections: Connections): Int =
   while queue.nonEmpty do
     val u = queue.dequeue()
     last = u
-    deg(u) -= 1
     for v <- connections(u) do
       deg(v) -= 1
       if deg(v) == 2 then queue.enqueue(v)
