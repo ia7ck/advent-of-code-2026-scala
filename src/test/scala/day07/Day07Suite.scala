@@ -9,6 +9,6 @@ class Day07Suite extends munit.FunSuite:
 
   test("Part 1"):
     val input = read("example.in")
-    val (x, y) = part2(parse(input))
+    val (x, y) = part1(parse(input))
     val expected = read("example.part1.out").stripTrailing
     assertEquals(s"$x,$y", expected)
